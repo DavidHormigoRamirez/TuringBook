@@ -1,6 +1,5 @@
 package com.turingalan.examen.di
 
-import com.turingalan.examen.data.BookDataSource
 import com.turingalan.examen.data.remote.BookApi
 import dagger.Module
 import dagger.Provides
@@ -11,8 +10,6 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
-import retrofit2.create
-import javax.inject.Qualifier
 import javax.inject.Singleton
 
 

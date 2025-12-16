@@ -9,9 +9,9 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
-import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
@@ -26,6 +26,7 @@ import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.turingalan.examen.R
 
 
 @Composable
@@ -115,7 +116,10 @@ fun ResultSuccessCountCard(
 
     ) {
         Column(verticalArrangement = Arrangement.Center) {
-            Text(text = "Hay $bookCount libros encontrados", modifier = Modifier.padding(8.dp))
+            Text(
+                text = pluralStringResource(R.plurals.books_found,bookCount,bookCount)
+            )
+
         }
     }
 }
@@ -131,7 +135,7 @@ fun ResultLoadingScreen(
         verticalArrangement = Arrangement.Center,
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
-        LoadingIndicator(modifier = modifier)
+        LoadingIndicator(modifier = modifier.size(48.dp))
     }
 }
 

@@ -4,9 +4,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.Card
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -26,7 +24,7 @@ fun BookDetailScreen(
 ) {
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
 
-    BookDetailSceen(
+    BookDetailScreen(
         modifier = modifier,
         title = uiState.title,
         publicationYear = uiState.publicationYear,
@@ -35,7 +33,7 @@ fun BookDetailScreen(
 }
 
 @Composable
-fun BookDetailSceen(
+fun BookDetailScreen(
     modifier: Modifier = Modifier,
     title:String,
     publicationYear: String,
@@ -58,7 +56,7 @@ fun BookDetailSceen(
             )
             if (authors.isNotEmpty()) {
                 Text(
-                    text=pluralStringResource(R.plurals.authors,authors.size),
+                    text = pluralStringResource(R.plurals.authors,authors.size),
                     style = MaterialTheme.typography.titleMedium
                 )
                 for (author in authors) {

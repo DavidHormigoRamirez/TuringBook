@@ -14,12 +14,12 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
 import androidx.navigation.NavBackStackEntry
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
-import androidx.navigation.toRoute
 import com.turingalan.examen.R
 import com.turingalan.examen.ui.detail.BookDetailScreen
 import com.turingalan.examen.ui.results.BookResultsScreen
@@ -94,7 +94,7 @@ fun MainNavigationBar(
         modifier = Modifier.background(color= MaterialTheme.colorScheme.primaryContainer),
         title = {
             Text(
-                "Turing Library",
+                text = stringResource(R.string.app_name),
                 color = MaterialTheme.colorScheme.onPrimaryContainer
             )
         },

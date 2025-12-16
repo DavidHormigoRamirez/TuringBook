@@ -25,7 +25,6 @@ abstract class AppModule {
 
     @Binds
     @Singleton
-    //abstract fun bindRepository(repository: BookFakeRepositoryImpl): BookRepository
     abstract fun bindRepository(repository: BookSolutionRepositoryImpl): BookRepository
 
     @Binds

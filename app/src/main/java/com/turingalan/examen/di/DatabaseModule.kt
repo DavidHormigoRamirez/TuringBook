@@ -2,7 +2,6 @@ package com.turingalan.examen.di
 
 import android.content.Context
 import androidx.room.Room
-import androidx.room.RoomDatabase
 import com.turingalan.examen.data.local.BookDao
 import com.turingalan.examen.data.local.LibraryDatabase
 import dagger.Module
